@@ -5,6 +5,7 @@ import { stage } from './foundation';
 import { size, tick } from './globe';
 import { flow } from './howiwork';
 import { leave } from './leave';
+import { phoneMenu } from './menu';
 import { startTyping } from './name';
 import { draw } from './page';
 
@@ -20,6 +21,7 @@ export function start(content) {
   bars2();
   flow();
   startTyping();
+  phoneMenu();
   requestAnimationFrame(tick);
   $('ft').onclick = () => leave('/admin');
 }

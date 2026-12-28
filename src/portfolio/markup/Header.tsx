@@ -4,11 +4,22 @@ export default function Header() {
     <>
       <header>
         <div className="w">
+          <button id="mb" className="mb" aria-label="Open the menu" aria-expanded="false" aria-controls="nav">
+            <i />
+            <i />
+            <i />
+          </button>
           <b id="nm2">Rashedul Islam Rifat</b>
-          <nav aria-label="Sections">
+          <nav id="nav" aria-label="Sections">
             <a href="#home">Home</a>
             <a href="#research">Research</a>
             <a href="#papers">Publications</a>
+            <a href="#docs" className="nvi">
+              <svg className="gx ui" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6" />
+              </svg>
+              Proposals
+            </a>
             <a href="#founder">Startup</a>
             <a href="#base">Foundation</a>
             <a href="#dsa">DSA</a>
