@@ -1,0 +1,1609 @@
+{
+  "c": {
+    "paper": [
+      {
+        "title": "My paper",
+        "authors": "Rashedul Islam Rifat",
+        "status": "Under review",
+        "venue": "",
+        "hv": true,
+        "about": "Write one or two lines on the question and the method.",
+        "role": "",
+        "tags": "",
+        "link": "",
+        "git": "",
+        "off": true,
+        "id": 1
+      }
+    ],
+    "doc": [
+      {
+        "title": "BellaRossa Campora",
+        "type": "Project proposal",
+        "about": "The written plan: why students need it, how it is built in phases, and how the results will be checked.",
+        "ask": true,
+        "loff": [
+          "pdf",
+          "pptx",
+          "html",
+          "live"
+        ],
+        "badge": "",
+        "id": 2
+      },
+      {
+        "title": "My research proposal",
+        "type": "Research proposal",
+        "about": "The question, why it matters, the method, and what a good result would look like.",
+        "ask": false,
+        "loff": [
+          "pdf",
+          "pptx",
+          "html",
+          "live"
+        ],
+        "badge": "",
+        "id": 3,
+        "off": true
+      },
+      {
+        "title": "BellaRossa Campora",
+        "type": "Project information",
+        "about": "One page on what it is, who it helps, and where it stands today.",
+        "ask": true,
+        "loff": [
+          "pdf",
+          "pptx",
+          "html",
+          "live"
+        ],
+        "badge": "",
+        "id": 4
+      },
+      {
+        "title": "BellaRossa Campora",
+        "type": "Presentation",
+        "about": "An interactive presentation: the problem, how the assistant works, and what comes next.",
+        "ask": true,
+        "loff": [
+          "pdf",
+          "pptx",
+          "html",
+          "live"
+        ],
+        "badge": "",
+        "id": 5
+      }
+    ],
+    "own": [],
+    "project": [
+      {
+        "title": "BellaRossa Campora",
+        "about": "Helps students in Bangladesh find universities, scholarships and IELTS practice in one place, with an assistant that shows its sources. I founded it and build its backend.",
+        "link": "",
+        "git": "",
+        "vid": "",
+        "tech": "Next.js, Express, PostgreSQL, TypeScript, Tailwind CSS",
+        "priv": true,
+        "badge": "Work in progress and testing",
+        "img": "M4",
+        "id": 6
+      },
+      {
+        "title": "Serenity Resort",
+        "about": "Guests book and pay online, and the owner runs the resort from a dashboard. I built the full stack with React, Node.js and MongoDB.",
+        "link": "https://serenity-resort-ten.vercel.app/",
+        "git": "https://github.com/rifatrashedulislam148-maker/serenity-resort",
+        "vid": "https://www.youtube.com/watch?v=WE95MfTg52I",
+        "tech": "React, Node.js, Express, MongoDB, Stripe",
+        "img": "SR",
+        "id": 7
+      },
+      {
+        "title": "HouseViz",
+        "about": "A 3D mall and office tower that you can walk through. The video demo takes you around it in 26 minutes.",
+        "link": "",
+        "git": "",
+        "vid": "https://www.youtube.com/watch?v=KeNr2UO0BMY",
+        "art": "Building",
+        "id": 8
+      }
+    ],
+    "vid": [
+      {
+        "title": "Selection sort in C++",
+        "topic": "Algorithms",
+        "len": "18:56",
+        "link": "https://www.youtube.com/watch?v=V2qpRKn2_aQ",
+        "id": 9
+      },
+      {
+        "title": "Selection sort, explained in Bangla",
+        "topic": "Algorithms",
+        "len": "5:22",
+        "link": "https://www.youtube.com/watch?v=zvcUJxvXiMA",
+        "id": 10
+      },
+      {
+        "title": "Simple, complex and compound sentences",
+        "topic": "English",
+        "len": "4:47",
+        "link": "https://www.youtube.com/watch?v=1RZRcw6eYm0",
+        "id": 11
+      },
+      {
+        "title": "HouseViz: 3D mall and office tower",
+        "topic": "Projects",
+        "len": "26:12",
+        "link": "https://www.youtube.com/watch?v=KeNr2UO0BMY",
+        "id": 12
+      },
+      {
+        "title": "Serenity Resort: customer and CEO tour",
+        "topic": "Projects",
+        "len": "30:00",
+        "link": "https://www.youtube.com/watch?v=9tj3HFHKI1g",
+        "id": 13
+      },
+      {
+        "title": "Serenity Resort: full live demo",
+        "topic": "Projects",
+        "len": "21:46",
+        "link": "https://www.youtube.com/watch?v=WE95MfTg52I",
+        "id": 14
+      },
+      {
+        "title": "Serenity Resort: project presentation",
+        "topic": "Projects",
+        "len": "23:04",
+        "link": "https://www.youtube.com/watch?v=8z7ao9Z8w6o",
+        "id": 15
+      }
+    ],
+    "area": [
+      {
+        "title": "Artificial intelligence",
+        "about": "Systems that learn from examples, and knowing when not to trust them.",
+        "art": "Network",
+        "id": 16
+      },
+      {
+        "title": "Agentic AI",
+        "about": "AI that plans, uses a tool, checks the result and tries again.",
+        "art": "Agent loop",
+        "id": 17
+      },
+      {
+        "title": "Retrieval-augmented generation (RAG)",
+        "about": "Finding the right page first, then answering with its source. I built this into BellaRossa.",
+        "art": "Retrieval",
+        "id": 18
+      },
+      {
+        "title": "Natural language processing",
+        "about": "Working with meaning when Bangla, English and Banglish mix.",
+        "art": "Words",
+        "id": 19
+      },
+      {
+        "title": "Computer vision",
+        "about": "Reading documents and scenes. BellaRossa already pre-checks ID cards with text recognition.",
+        "art": "Scan",
+        "id": 20
+      },
+      {
+        "title": "Low-resource languages",
+        "about": "Good tools for languages with little training data, starting with Bangla.",
+        "art": "Languages",
+        "id": 21
+      }
+    ],
+    "int": [
+      {
+        "title": "Can an AI answer be trusted?",
+        "about": "Answers that come only from checked sources, and an honest “I don’t know” when the source is missing.",
+        "icon": "Shield",
+        "id": 22
+      },
+      {
+        "title": "Does AI understand how Bangladesh writes?",
+        "about": "Questions in Bangla, English and Banglish, often mixed in one sentence.",
+        "icon": "Chat",
+        "id": 23
+      },
+      {
+        "title": "Can AI feedback replace a costly tutor?",
+        "about": "How close an estimated IELTS band is to a real examiner, and where it fails.",
+        "icon": "Chart",
+        "id": 24
+      }
+    ],
+    "stu": [
+      {
+        "title": "Does the assistant stay with its sources?",
+        "method": "It answers only from published pages and shows the source.",
+        "limit": "Ten cases are far too few to claim an accuracy rate.",
+        "n": "10",
+        "of": "10",
+        "unit": "test cases passed",
+        "id": 25
+      },
+      {
+        "title": "Is the writing feedback honest?",
+        "method": "Every quote is checked against the student’s own text before it is shown.",
+        "limit": "Bands are not yet compared with a real IELTS examiner.",
+        "n": "10",
+        "of": "10",
+        "unit": "test cases passed",
+        "id": 26
+      },
+      {
+        "title": "Can AI read a university page correctly?",
+        "method": "AI extracts the facts, then a person approves each one.",
+        "limit": "Tested on one university only, TUM.",
+        "n": "11",
+        "of": "11",
+        "unit": "checks passed",
+        "id": 27
+      }
+    ],
+    "cyc": [
+      {
+        "title": "Question",
+        "head": "Ask a small, clear question",
+        "about": "It has to matter to a real student, and it has to be possible to test.",
+        "id": 28
+      },
+      {
+        "title": "Read",
+        "head": "Read what others found",
+        "about": "Papers first, so I do not repeat work that already exists.",
+        "id": 29
+      },
+      {
+        "title": "Build",
+        "head": "Build the smallest version",
+        "about": "One working path from start to end, before anything pretty.",
+        "id": 30
+      },
+      {
+        "title": "Test",
+        "head": "Try to break it",
+        "about": "Hard cases, wrong input, mixed Bangla and English.",
+        "id": 31
+      },
+      {
+        "title": "Write",
+        "head": "Write the result and its limits",
+        "about": "What worked, what did not, and how few cases I had.",
+        "id": 32
+      },
+      {
+        "title": "Share",
+        "head": "Share it and listen",
+        "about": "A paper, a demo or a class. The feedback starts the next question.",
+        "id": 33
+      }
+    ],
+    "fl": [
+      {
+        "title": "Question",
+        "about": "Bangla, English or Banglish",
+        "id": 34
+      },
+      {
+        "title": "Search",
+        "about": "Only in published pages",
+        "id": 35
+      },
+      {
+        "title": "Write",
+        "about": "AI drafts the answer",
+        "id": 36
+      },
+      {
+        "title": "Check",
+        "about": "Does the source really say this?",
+        "id": 37
+      },
+      {
+        "title": "Reply",
+        "about": "With the source, or an honest “I don’t know”",
+        "id": 38
+      }
+    ],
+    "pho": [
+      {
+        "title": "Blue shirt",
+        "img": "OLD",
+        "id": 39
+      },
+      {
+        "title": "Dark suit",
+        "img": "A3",
+        "id": 40
+      },
+      {
+        "title": "Red shirt",
+        "img": "A4",
+        "id": 41
+      }
+    ],
+    "jr": [
+      {
+        "title": "Ask",
+        "about": "Bella, the assistant, answers in Bangla, English or Banglish and shows her source.",
+        "icon": "Chat",
+        "id": 42
+      },
+      {
+        "title": "Explore",
+        "about": "Countries, universities and scholarships in one place.",
+        "icon": "Globe",
+        "id": 43
+      },
+      {
+        "title": "Check",
+        "about": "See which scholarships fit, and why.",
+        "icon": "Check",
+        "id": 44
+      },
+      {
+        "title": "Practise",
+        "about": "IELTS practice with feedback the student can use.",
+        "icon": "Mic",
+        "id": 45
+      },
+      {
+        "title": "Follow a plan",
+        "about": "A year-by-year roadmap that ticks off as the student moves.",
+        "icon": "Flag",
+        "id": 46
+      }
+    ],
+    "qa": [
+      {
+        "title": "Where does Rifat live, country",
+        "about": "Rifat is based in Bangladesh.",
+        "id": 47
+      }
+    ],
+    "fut": [
+      {
+        "title": "Built and being tested",
+        "state": "Testing",
+        "items": "Search for universities and scholarships that fit\nIELTS practice, with an AI speaking examiner\nFeedback on writing, SOP and CV\nAnswers in Bangla, English or Banglish, with the source",
+        "id": 48
+      },
+      {
+        "title": "The next step",
+        "state": "In progress",
+        "items": "Every application tracked in one place\nReminders before each deadline\nRanked scholarships and a cost comparison\nVisa interview practice",
+        "id": 49
+      },
+      {
+        "title": "The full vision",
+        "state": "Planned",
+        "items": "Research help, from finding a supervisor to the first email\nCertificates anyone can verify, using blockchain\nHuman mentors and a student community\nMore countries, and tools for partner organisations",
+        "id": 50
+      }
+    ],
+    "dest": [
+      {
+        "title": "Germany",
+        "lat": "52.5",
+        "lon": "13.4",
+        "id": 51
+      },
+      {
+        "title": "Canada",
+        "lat": "45.4",
+        "lon": "-75.7",
+        "id": 52
+      },
+      {
+        "title": "Australia",
+        "lat": "-35.3",
+        "lon": "149.1",
+        "id": 53
+      },
+      {
+        "title": "Finland",
+        "lat": "60.2",
+        "lon": "24.9",
+        "id": 54
+      },
+      {
+        "title": "Japan",
+        "lat": "35.7",
+        "lon": "139.7",
+        "id": 55
+      },
+      {
+        "title": "Italy",
+        "lat": "41.9",
+        "lon": "12.5",
+        "id": 56
+      }
+    ],
+    "yr": [
+      {
+        "year": "2020",
+        "title": "SSC",
+        "about": "G.K. Model High School",
+        "id": 57
+      },
+      {
+        "year": "2022",
+        "title": "HSC",
+        "about": "Kazi Azim Uddin College",
+        "id": 58
+      },
+      {
+        "year": "2023",
+        "title": "B.Sc. in CSE begins",
+        "about": "Southeast University",
+        "id": 59
+      },
+      {
+        "year": "2025",
+        "title": "BellaTech Logic",
+        "about": "My teaching channel opens in December",
+        "id": 60
+      },
+      {
+        "year": "Now",
+        "title": "4th year",
+        "about": "BellaRossa Campora and a paper under review",
+        "id": 61
+      }
+    ],
+    "about": [
+      {
+        "title": "Studying",
+        "about": "Computer Science and Engineering at Southeast University, 4th year",
+        "id": 62
+      },
+      {
+        "title": "Building",
+        "about": "BellaRossa Campora, as founder and CEO",
+        "id": 63
+      },
+      {
+        "title": "Teaching",
+        "about": "Higher Mathematics and English for 4.5+ years, and lessons in Bangla on YouTube",
+        "id": 64
+      },
+      {
+        "title": "Next",
+        "about": "A Master’s or PhD where I can do research",
+        "id": 65
+      }
+    ],
+    "lcp": [],
+    "pat": [
+      {
+        "title": "Two pointers",
+        "about": "Sorted data, pairs, palindromes",
+        "id": 66
+      },
+      {
+        "title": "Sliding window",
+        "about": "The best part of a longer line",
+        "id": 67
+      },
+      {
+        "title": "Hash map",
+        "about": "Have I seen this before?",
+        "id": 68
+      },
+      {
+        "title": "Binary search",
+        "about": "Sorted data, or a yes and no border",
+        "id": 69
+      },
+      {
+        "title": "Stack",
+        "about": "Brackets, undo, next greater value",
+        "id": 70
+      },
+      {
+        "title": "Tree and graph search",
+        "about": "Levels, paths and connected groups",
+        "id": 71
+      },
+      {
+        "title": "Heap",
+        "about": "The top few, or the next smallest",
+        "id": 72
+      },
+      {
+        "title": "Dynamic programming",
+        "about": "The same small question again and again",
+        "id": 73
+      }
+    ],
+    "education": [
+      {
+        "title": "B.Sc. in Computer Science and Engineering",
+        "at": "Southeast University, Batch 65",
+        "year": "2023 to present",
+        "state": "Now",
+        "res": "First class",
+        "tmp": true,
+        "about": "4th year. Maths, programming, systems, software and AI.",
+        "icon": "CGPA",
+        "id": 74
+      },
+      {
+        "title": "HSC",
+        "at": "Kazi Azim Uddin College",
+        "year": "2022",
+        "state": "Done",
+        "res": "Grade A",
+        "about": "Higher Secondary Certificate.",
+        "icon": "Certificates",
+        "id": 75
+      },
+      {
+        "title": "SSC",
+        "at": "G.K. Model High School",
+        "year": "2020",
+        "state": "Done",
+        "res": "Grade A",
+        "about": "Secondary School Certificate.",
+        "icon": "Awards",
+        "id": 76
+      },
+      {
+        "title": "Master’s or PhD",
+        "at": "Where I can do research",
+        "year": "Next",
+        "state": "Planned",
+        "res": "",
+        "about": "I want to study how far AI answers can be trusted, in the languages students really use.",
+        "icon": "GRE",
+        "id": 77
+      }
+    ],
+    "experience": [
+      {
+        "title": "Founder and CEO",
+        "at": "BellaRossa Campora",
+        "year": "",
+        "state": "Now",
+        "res": "",
+        "about": "I started it and build the backend, database and security.",
+        "icon": "Contests",
+        "id": 78
+      },
+      {
+        "title": "Teacher and mentor",
+        "at": "4.5+ years",
+        "year": "",
+        "state": "",
+        "res": "",
+        "about": "Higher Mathematics and English at Avash Academic Coaching, Srijon Academic and Global Education Centre.",
+        "icon": "Workshops",
+        "id": 79
+      },
+      {
+        "title": "Channel creator",
+        "at": "BellaTech Logic on YouTube",
+        "year": "Since December 2025",
+        "state": "Now",
+        "res": "",
+        "about": "Programming, data structures and English grammar in Bangla.",
+        "icon": "TOEFL",
+        "id": 80
+      }
+    ],
+    "notes": [],
+    "hob": [
+      {
+        "title": "Coding",
+        "about": "Small ideas that turn into working things.",
+        "art": "Coding",
+        "id": 81
+      },
+      {
+        "title": "Travelling",
+        "about": "New places and new people.",
+        "art": "Travel",
+        "id": 82
+      },
+      {
+        "title": "Listening to music",
+        "about": "It keeps me company while I work.",
+        "art": "Music",
+        "id": 83
+      },
+      {
+        "title": "Learning about space",
+        "about": "Planets, stars and how far we can go.",
+        "art": "Space",
+        "id": 84
+      },
+      {
+        "title": "The ocean",
+        "about": "A whole world we still know little about.",
+        "art": "Ocean",
+        "id": 85
+      },
+      {
+        "title": "Research articles",
+        "about": "Reading what others found, and why.",
+        "art": "Articles",
+        "id": 86
+      },
+      {
+        "title": "Thinking",
+        "about": "Quiet time to turn a question over.",
+        "art": "Thinking",
+        "id": 87
+      }
+    ],
+    "pics": [
+      {
+        "title": "Blue shirt",
+        "album": "Portraits",
+        "img": "OLD",
+        "id": 88
+      },
+      {
+        "title": "Dark suit",
+        "album": "Portraits",
+        "img": "A3",
+        "id": 89
+      },
+      {
+        "title": "Red shirt",
+        "album": "Portraits",
+        "img": "A4",
+        "id": 90
+      }
+    ],
+    "gal": [
+      {
+        "title": "Portrait",
+        "about": "A quiet moment",
+        "img": "G1",
+        "icon": "Person",
+        "id": 91
+      },
+      {
+        "title": "Teaching",
+        "about": "In front of a class",
+        "icon": "Book",
+        "id": 92
+      },
+      {
+        "title": "In a suit",
+        "about": "Ready to present",
+        "img": "G3",
+        "icon": "Person",
+        "id": 93
+      },
+      {
+        "title": "Coding",
+        "about": "Building BellaRossa",
+        "icon": "Code",
+        "id": 94
+      },
+      {
+        "title": "Studio",
+        "about": "Red shirt day",
+        "img": "G2",
+        "icon": "Person",
+        "id": 95
+      },
+      {
+        "title": "Campus",
+        "about": "Southeast University",
+        "icon": "Campus",
+        "id": 96
+      }
+    ],
+    "ach": [
+      {
+        "title": "CGPA",
+        "hint": "Out of 4.00",
+        "v": "First class",
+        "d": "",
+        "tmp": true,
+        "icon": "CGPA",
+        "off": false,
+        "id": 97
+      },
+      {
+        "title": "IELTS",
+        "hint": "Overall band and date",
+        "v": "",
+        "d": "",
+        "tmp": false,
+        "icon": "IELTS",
+        "off": false,
+        "id": 98
+      },
+      {
+        "title": "TOEFL",
+        "hint": "Total score and date",
+        "v": "",
+        "d": "",
+        "tmp": false,
+        "icon": "TOEFL",
+        "off": false,
+        "id": 99
+      },
+      {
+        "title": "GRE",
+        "hint": "Verbal, Quant, Writing",
+        "v": "",
+        "d": "",
+        "tmp": false,
+        "icon": "GRE",
+        "off": false,
+        "id": 100
+      },
+      {
+        "title": "Awards",
+        "hint": "Prize, who gave it, year",
+        "v": "",
+        "d": "",
+        "tmp": false,
+        "icon": "Awards",
+        "off": false,
+        "id": 101
+      },
+      {
+        "title": "Certificates",
+        "hint": "Course, who issued it, link",
+        "v": "",
+        "d": "",
+        "tmp": false,
+        "icon": "Certificates",
+        "off": false,
+        "id": 102
+      },
+      {
+        "title": "Scholarships",
+        "hint": "Name and amount or percent",
+        "v": "",
+        "d": "",
+        "tmp": false,
+        "icon": "Scholarships",
+        "off": false,
+        "id": 103
+      },
+      {
+        "title": "Contests",
+        "hint": "Contest, team, place",
+        "v": "",
+        "d": "",
+        "tmp": false,
+        "icon": "Contests",
+        "off": true,
+        "id": 104
+      },
+      {
+        "title": "Workshops",
+        "hint": "Seminar or conference, year",
+        "v": "",
+        "d": "",
+        "tmp": false,
+        "icon": "Workshops",
+        "off": false,
+        "id": 105
+      },
+      {
+        "title": "Volunteering",
+        "hint": "Club or group, your role",
+        "v": "",
+        "d": "",
+        "tmp": false,
+        "icon": "Volunteering",
+        "off": true,
+        "id": 106
+      },
+      {
+        "title": "Languages",
+        "hint": "Bangla, English and your level",
+        "v": "",
+        "d": "",
+        "tmp": false,
+        "icon": "Languages",
+        "off": false,
+        "id": 107
+      },
+      {
+        "title": "Referees",
+        "hint": "Names only after they agree",
+        "v": "",
+        "d": "",
+        "tmp": false,
+        "icon": "Referees",
+        "off": false,
+        "id": 108
+      }
+    ],
+    "course": [
+      {
+        "title": "Differential and Integral Calculus",
+        "about": "How a model learns: small steps down a slope.",
+        "group": "Maths",
+        "mark": "No label",
+        "git": "",
+        "notes": "",
+        "vid": "",
+        "id": 109
+      },
+      {
+        "title": "Linear Algebra and Vector Analysis",
+        "about": "Search by meaning compares vectors. Bella finds pages this way.",
+        "group": "Maths",
+        "mark": "No label",
+        "git": "",
+        "notes": "",
+        "vid": "",
+        "id": 110
+      },
+      {
+        "title": "Discrete Mathematics",
+        "about": "Clear yes or no rules, like a scholarship eligibility check.",
+        "group": "Maths",
+        "mark": "No label",
+        "git": "",
+        "notes": "",
+        "vid": "",
+        "id": 111
+      },
+      {
+        "title": "Probability and Statistics",
+        "about": "Knowing that ten test cases do not prove an accuracy rate.",
+        "group": "Maths",
+        "mark": "No label",
+        "git": "",
+        "notes": "",
+        "vid": "",
+        "id": 112
+      },
+      {
+        "title": "Numerical Methods",
+        "about": "Getting a good answer when an exact one is out of reach.",
+        "group": "Maths",
+        "mark": "No label",
+        "git": "",
+        "notes": "",
+        "vid": "",
+        "id": 113
+      },
+      {
+        "title": "Differential Equations and Transforms",
+        "about": "Describing how things change over time.",
+        "group": "Maths",
+        "mark": "No label",
+        "git": "",
+        "notes": "",
+        "vid": "",
+        "id": 114
+      },
+      {
+        "title": "Structured Programming",
+        "about": "The first habit: break a problem into small steps.",
+        "group": "Programming",
+        "mark": "No label",
+        "git": "",
+        "notes": "",
+        "vid": "",
+        "id": 115
+      },
+      {
+        "title": "Object Oriented Programming",
+        "about": "Keeping a growing program in parts that make sense.",
+        "group": "Programming",
+        "mark": "No label",
+        "git": "",
+        "notes": "",
+        "vid": "",
+        "id": 116
+      },
+      {
+        "title": "Data Structures",
+        "about": "Choosing the right shape for the data first.",
+        "group": "Programming",
+        "mark": "No label",
+        "git": "",
+        "notes": "",
+        "vid": "",
+        "id": 117
+      },
+      {
+        "title": "Algorithm",
+        "about": "Making a search fast enough to feel instant.",
+        "group": "Programming",
+        "mark": "No label",
+        "git": "",
+        "notes": "",
+        "vid": "https://www.youtube.com/watch?v=V2qpRKn2_aQ",
+        "id": 118
+      },
+      {
+        "title": "Theory of Computing",
+        "about": "What a computer can and cannot decide.",
+        "group": "Programming",
+        "mark": "No label",
+        "git": "",
+        "notes": "",
+        "vid": "",
+        "id": 119
+      },
+      {
+        "title": "Digital Logic Design",
+        "about": "How simple gates become a machine.",
+        "group": "Systems",
+        "mark": "No label",
+        "git": "",
+        "notes": "",
+        "vid": "",
+        "id": 120
+      },
+      {
+        "title": "Computer Architecture",
+        "about": "Why some code is fast and some is slow.",
+        "group": "Systems",
+        "mark": "No label",
+        "git": "",
+        "notes": "",
+        "vid": "",
+        "id": 121
+      },
+      {
+        "title": "Microprocessors and Microcontrollers",
+        "about": "Code that talks to real hardware.",
+        "group": "Systems",
+        "mark": "No label",
+        "git": "",
+        "notes": "",
+        "vid": "",
+        "id": 122
+      },
+      {
+        "title": "Operating Systems",
+        "about": "Many jobs at once, without breaking each other.",
+        "group": "Systems",
+        "mark": "No label",
+        "git": "",
+        "notes": "",
+        "vid": "",
+        "id": 123
+      },
+      {
+        "title": "Data Communication",
+        "about": "How a message crosses the world.",
+        "group": "Systems",
+        "mark": "No label",
+        "git": "",
+        "notes": "",
+        "vid": "",
+        "id": 124
+      },
+      {
+        "title": "Computer Networking and Security",
+        "about": "Login, request limits and safe headers in BellaRossa.",
+        "group": "Systems",
+        "mark": "No label",
+        "git": "",
+        "notes": "",
+        "vid": "",
+        "id": 125
+      },
+      {
+        "title": "Database Management System",
+        "about": "The PostgreSQL tables behind BellaRossa and this site.",
+        "group": "Software",
+        "mark": "No label",
+        "git": "",
+        "notes": "",
+        "vid": "",
+        "id": 126
+      },
+      {
+        "title": "System Analysis and Design",
+        "about": "Planning the parts before writing the code.",
+        "group": "Software",
+        "mark": "No label",
+        "git": "",
+        "notes": "",
+        "vid": "",
+        "id": 127
+      },
+      {
+        "title": "Software Engineering",
+        "about": "Tests and a review before every change goes live.",
+        "group": "Software",
+        "mark": "No label",
+        "git": "",
+        "notes": "",
+        "vid": "",
+        "id": 128
+      },
+      {
+        "title": "Web Development Project Lab",
+        "about": "Serenity Resort, BellaRossa Campora and this portfolio.",
+        "group": "Software",
+        "mark": "No label",
+        "git": "https://github.com/rifatrashedulislam148-maker/serenity-resort",
+        "notes": "",
+        "vid": "",
+        "id": 129
+      },
+      {
+        "title": "Artificial Intelligence",
+        "about": "Teaching a program to search, plan and choose.",
+        "group": "AI",
+        "mark": "No label",
+        "git": "",
+        "notes": "",
+        "vid": "",
+        "id": 130
+      },
+      {
+        "title": "Machine Learning",
+        "about": "Learning from examples, then checking on new ones.",
+        "group": "AI",
+        "mark": "No label",
+        "git": "",
+        "notes": "",
+        "vid": "",
+        "id": 131
+      },
+      {
+        "title": "Final Year Design Project",
+        "about": "The project that brings the four years together.",
+        "group": "AI",
+        "mark": "No label",
+        "git": "",
+        "notes": "",
+        "vid": "",
+        "id": 132
+      }
+    ],
+    "skill": [
+      {
+        "title": "React",
+        "logo": "react",
+        "color": "#61dafb",
+        "where": "BellaRossa Campora, Serenity Resort, This portfolio",
+        "note": "",
+        "group": "Frontend and 3D",
+        "id": 133
+      },
+      {
+        "title": "Next.js",
+        "logo": "nextdotjs",
+        "color": "#fff",
+        "where": "BellaRossa Campora, This portfolio",
+        "note": "",
+        "group": "Frontend and 3D",
+        "id": 134
+      },
+      {
+        "title": "Tailwind CSS",
+        "logo": "tailwindcss",
+        "color": "#38bdf8",
+        "where": "BellaRossa Campora, This portfolio",
+        "note": "",
+        "group": "Frontend and 3D",
+        "id": 135
+      },
+      {
+        "title": "shadcn/ui",
+        "logo": "shadcnui",
+        "color": "#fff",
+        "where": "This portfolio",
+        "note": "",
+        "group": "Frontend and 3D",
+        "id": 136
+      },
+      {
+        "title": "Three.js",
+        "logo": "threedotjs",
+        "color": "#fff",
+        "where": "This portfolio",
+        "note": "",
+        "group": "Frontend and 3D",
+        "id": 137
+      },
+      {
+        "title": "Framer Motion",
+        "logo": "framer",
+        "color": "#b9a2ff",
+        "where": "This portfolio",
+        "note": "",
+        "group": "Frontend and 3D",
+        "id": 138
+      },
+      {
+        "title": "GSAP",
+        "logo": "gsap",
+        "color": "#0ae448",
+        "where": "This portfolio",
+        "note": "",
+        "group": "Frontend and 3D",
+        "id": 139
+      },
+      {
+        "title": "OpenGL",
+        "logo": "opengl",
+        "color": "#9cc4e4",
+        "where": "",
+        "note": "",
+        "group": "Frontend and 3D",
+        "id": 140
+      },
+      {
+        "title": "Node.js",
+        "logo": "nodedotjs",
+        "color": "#6cc24a",
+        "where": "BellaRossa Campora, Serenity Resort",
+        "note": "",
+        "group": "Backend and data",
+        "id": 141
+      },
+      {
+        "title": "Express",
+        "logo": "express",
+        "color": "#fff",
+        "where": "BellaRossa Campora, Serenity Resort",
+        "note": "",
+        "group": "Backend and data",
+        "id": 142
+      },
+      {
+        "title": "PostgreSQL",
+        "logo": "postgresql",
+        "color": "#7ea6e0",
+        "where": "BellaRossa Campora, This portfolio",
+        "note": "",
+        "group": "Backend and data",
+        "id": 143
+      },
+      {
+        "title": "MongoDB",
+        "logo": "mongodb",
+        "color": "#4db33d",
+        "where": "Serenity Resort",
+        "note": "",
+        "group": "Backend and data",
+        "id": 144
+      },
+      {
+        "title": "Firebase",
+        "logo": "firebase",
+        "color": "#ff9100",
+        "where": "BellaRossa Campora, Serenity Resort, This portfolio",
+        "note": "",
+        "group": "Backend and data",
+        "id": 145
+      },
+      {
+        "title": "Supabase",
+        "logo": "supabase",
+        "color": "#3fcf8e",
+        "where": "BellaRossa Campora",
+        "note": "",
+        "group": "Backend and data",
+        "id": 146
+      },
+      {
+        "title": "Drizzle",
+        "logo": "drizzle",
+        "color": "#c5f74f",
+        "where": "This portfolio",
+        "note": "",
+        "group": "Backend and data",
+        "id": 147
+      },
+      {
+        "title": "Zod",
+        "logo": "zod",
+        "color": "#8fb4ff",
+        "where": "BellaRossa Campora",
+        "note": "",
+        "group": "Backend and data",
+        "id": 148
+      },
+      {
+        "title": "Stripe",
+        "logo": "stripe",
+        "color": "#8f8bff",
+        "where": "Serenity Resort",
+        "note": "",
+        "group": "Backend and data",
+        "id": 149
+      },
+      {
+        "title": "Brevo",
+        "logo": "brevo",
+        "color": "#3ddc97",
+        "where": "BellaRossa Campora, Serenity Resort, This portfolio",
+        "note": "",
+        "group": "Backend and data",
+        "id": 150
+      },
+      {
+        "title": "MySQL",
+        "logo": "mysql",
+        "color": "#6fb1d6",
+        "where": "",
+        "note": "",
+        "group": "Backend and data",
+        "id": 151
+      },
+      {
+        "title": "Oracle SQL",
+        "logo": "oracle",
+        "color": "#ff6b5e",
+        "where": "",
+        "note": "",
+        "group": "Backend and data",
+        "id": 152
+      },
+      {
+        "title": "C++",
+        "logo": "cplusplus",
+        "color": "#6aa5e0",
+        "where": "",
+        "note": "",
+        "group": "Languages",
+        "id": 153
+      },
+      {
+        "title": "Java",
+        "logo": "openjdk",
+        "color": "#fff",
+        "where": "",
+        "note": "",
+        "group": "Languages",
+        "id": 154
+      },
+      {
+        "title": "TypeScript",
+        "logo": "typescript",
+        "color": "#4f95de",
+        "where": "BellaRossa Campora, This portfolio",
+        "note": "",
+        "group": "Languages",
+        "id": 155
+      },
+      {
+        "title": "JavaScript",
+        "logo": "javascript",
+        "color": "#f7df1e",
+        "where": "BellaRossa Campora, Serenity Resort",
+        "note": "",
+        "group": "Languages",
+        "id": 156
+      },
+      {
+        "title": "HTML",
+        "logo": "html5",
+        "color": "#ff7043",
+        "where": "BellaRossa Campora, Serenity Resort, This portfolio",
+        "note": "",
+        "group": "Languages",
+        "id": 157
+      },
+      {
+        "title": "CSS",
+        "logo": "css",
+        "color": "#a97be0",
+        "where": "BellaRossa Campora, Serenity Resort, This portfolio",
+        "note": "",
+        "group": "Languages",
+        "id": 158
+      },
+      {
+        "title": "SQL",
+        "logo": "",
+        "color": "",
+        "where": "BellaRossa Campora, This portfolio",
+        "note": "",
+        "group": "Languages",
+        "id": 159
+      },
+      {
+        "title": "VS Code",
+        "logo": "visualstudiocode",
+        "color": "#3ea6f2",
+        "where": "BellaRossa Campora, Serenity Resort, This portfolio",
+        "note": "My favourite editor",
+        "group": "Editors",
+        "id": 160
+      },
+      {
+        "title": "Cursor",
+        "logo": "cursor",
+        "color": "#fff",
+        "where": "",
+        "note": "",
+        "group": "Editors",
+        "id": 161
+      },
+      {
+        "title": "IntelliJ IDEA",
+        "logo": "intellijidea",
+        "color": "#ff5fa8",
+        "where": "",
+        "note": "",
+        "group": "Editors",
+        "id": 162
+      },
+      {
+        "title": "Code::Blocks",
+        "logo": "codeblocks",
+        "color": "#7fd15b",
+        "where": "",
+        "note": "",
+        "group": "Editors",
+        "id": 163
+      },
+      {
+        "title": "Google Colab",
+        "logo": "googlecolab",
+        "color": "#f9ab00",
+        "where": "",
+        "note": "",
+        "group": "Editors",
+        "id": 164
+      },
+      {
+        "title": "PowerShell",
+        "logo": "powershell",
+        "color": "#6ea3ff",
+        "where": "BellaRossa Campora",
+        "note": "",
+        "group": "Editors",
+        "id": 165
+      },
+      {
+        "title": "Git",
+        "logo": "git",
+        "color": "#f05032",
+        "where": "BellaRossa Campora, Serenity Resort, This portfolio",
+        "note": "",
+        "group": "Tools",
+        "id": 166
+      },
+      {
+        "title": "GitHub",
+        "logo": "github",
+        "color": "#fff",
+        "where": "BellaRossa Campora, Serenity Resort, This portfolio",
+        "note": "",
+        "group": "Tools",
+        "id": 167
+      },
+      {
+        "title": "GitHub Actions",
+        "logo": "githubactions",
+        "color": "#4f9cff",
+        "where": "BellaRossa Campora",
+        "note": "",
+        "group": "Tools",
+        "id": 168
+      },
+      {
+        "title": "Vercel",
+        "logo": "vercel",
+        "color": "#fff",
+        "where": "BellaRossa Campora, Serenity Resort, This portfolio",
+        "note": "",
+        "group": "Tools",
+        "id": 169
+      },
+      {
+        "title": "Cloudflare",
+        "logo": "cloudflare",
+        "color": "#f6821f",
+        "where": "BellaRossa Campora",
+        "note": "",
+        "group": "Tools",
+        "id": 170
+      },
+      {
+        "title": "Postman",
+        "logo": "postman",
+        "color": "#ff6c37",
+        "where": "",
+        "note": "",
+        "group": "Tools",
+        "id": 171
+      },
+      {
+        "title": "Figma",
+        "logo": "figma",
+        "color": "#f24e1e",
+        "where": "",
+        "note": "",
+        "group": "Tools",
+        "id": 172
+      },
+      {
+        "title": "Vite",
+        "logo": "vite",
+        "color": "#a98bff",
+        "where": "Serenity Resort",
+        "note": "",
+        "group": "Tools",
+        "id": 173
+      },
+      {
+        "title": "pnpm",
+        "logo": "pnpm",
+        "color": "#f9ad00",
+        "where": "BellaRossa Campora, This portfolio",
+        "note": "",
+        "group": "Tools",
+        "id": 174
+      },
+      {
+        "title": "ESLint",
+        "logo": "eslint",
+        "color": "#8d86f5",
+        "where": "BellaRossa Campora, This portfolio",
+        "note": "",
+        "group": "Tools",
+        "id": 175
+      },
+      {
+        "title": "ChatGPT",
+        "logo": "openai",
+        "color": "#fff",
+        "where": "",
+        "note": "",
+        "group": "AI tools",
+        "id": 176
+      },
+      {
+        "title": "Claude",
+        "logo": "claude",
+        "color": "#e08a6a",
+        "where": "",
+        "note": "",
+        "group": "AI tools",
+        "id": 177
+      },
+      {
+        "title": "Gemini",
+        "logo": "googlegemini",
+        "color": "#8ab4f8",
+        "where": "",
+        "note": "",
+        "group": "AI tools",
+        "id": 178
+      },
+      {
+        "title": "GitHub Copilot",
+        "logo": "githubcopilot",
+        "color": "#fff",
+        "where": "",
+        "note": "",
+        "group": "AI tools",
+        "id": 179
+      },
+      {
+        "title": "Perplexity",
+        "logo": "perplexity",
+        "color": "#3fc1cf",
+        "where": "",
+        "note": "",
+        "group": "AI tools",
+        "id": 180
+      },
+      {
+        "title": "NotebookLM",
+        "logo": "notebooklm",
+        "color": "#fff",
+        "where": "",
+        "note": "",
+        "group": "AI tools",
+        "id": 181
+      },
+      {
+        "title": "DeepSeek",
+        "logo": "deepseek",
+        "color": "#7d93ff",
+        "where": "",
+        "note": "",
+        "group": "AI tools",
+        "id": 182
+      },
+      {
+        "title": "Hugging Face",
+        "logo": "huggingface",
+        "color": "#ffd21e",
+        "where": "",
+        "note": "",
+        "group": "AI tools",
+        "id": 183
+      }
+    ]
+  },
+  "bot": {
+    "on": true,
+    "img": "",
+    "name": "Rossa",
+    "hi": "Privet! I am Rossa, the AI assistant here. Ask me anything about Rifat: his research, projects, skills or studies.",
+    "fan": "Honestly? I am a big fan! 🌹 He builds AI, teaches Higher Mathematics and English, runs his own YouTube channel, and founded a startup, all while finishing his Computer Science degree. What I admire most is that he does not just trust his AI, he tests it. And he explains hard things simply, in Bangla too. Yes, I may be a little biased, but everything I said is on this page, so you can check it!",
+    "ask": "I am a recruiter. Give me a summary\nWhat do you think of Rifat?\nWhat is his research about?\nTell me about BellaRossa\nWhat has he built?\nWhich tools does he use?",
+    "purposes": "Internship\nResearch\nFreelance\nProject\nTeaching\nGeneral"
+  },
+  "sec": {
+    "founder": {
+      "c": "pink"
+    },
+    "studies": {
+      "c": "pink"
+    },
+    "projects": {
+      "c": "pink"
+    },
+    "moments": {
+      "c": "pink"
+    },
+    "path": {
+      "c": "pink"
+    },
+    "contact": {
+      "c": "pink"
+    }
+  },
+  "order": [],
+  "txt": {},
+  "big": {},
+  "fnd": {
+    "n1": "BellaRossa",
+    "n2": "Campora",
+    "logo": "",
+    "text": "BellaRossa Campora is an AI-native study-abroad platform, founded by *Rashedul Islam Rifat* and built in Bangladesh. My plan is one place for the whole journey, from the first question a student asks in Bangla to the first day on a campus abroad.",
+    "facts": "Founder and CEO\nBuilt in Bangladesh\nWork in progress and testing",
+    "link": ""
+  },
+  "prof": {
+    "name": "Rashedul Islam Rifat",
+    "open": "Open to Master’s and PhD opportunities",
+    "lines": "AI researcher in training\nFull-stack developer\nFounder of BellaRossa Campora",
+    "say": "I am a 4th-year Computer Science and Engineering student at Southeast University, Bangladesh. I build AI systems for students, then test when their answers can be trusted."
+  },
+  "now": {
+    "on": true,
+    "doing": "Building this portfolio and testing BellaRossa",
+    "mood": "Focused",
+    "free": "Open to talk",
+    "more": "",
+    "days": 14,
+    "at": 1798459800000
+  },
+  "fxOn": true,
+  "empty": false,
+  "alg": [],
+  "lc": {
+    "url": "",
+    "easy": "",
+    "medium": "",
+    "hard": "",
+    "date": ""
+  },
+  "link": {
+    "scholar": "",
+    "orcid": "",
+    "cv": "",
+    "email": "rifatrashedulislam148@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/rashedul-islam-rifat-aa249136b",
+    "github": "https://github.com/rifatrashedulislam148-maker",
+    "yname": "BellaTech Logic",
+    "yabout": "My YouTube channel, since December 2025. Programming, data structures and English grammar, step by step.",
+    "yurl": "https://www.youtube.com/@RashedulIslamRifat-n2l"
+  }
+}

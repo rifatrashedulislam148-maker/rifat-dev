@@ -1,43 +1,35 @@
+import { randomInt } from "node:crypto";
 import { NextResponse } from "next/server";
-import { db } from "@/db";
+import { getDb } from "@/db";
 import { passwordResetOtps } from "@/db/schema";
+import { ownerEmail } from "@/lib/auth";
+import { emailOwner } from "@/lib/email";
+import { fail, readJson, sameOrigin, str } from "@/lib/http";
+import { allow, secretHash, visitor } from "@/lib/limits";
 
 export async function POST(request: Request) {
+    if (!sameOrigin(request)) return fail("Not allowed.", 403);
+    const email = str((await readJson(request, 1_000))?.email, 120).toLowerCase();
+    if (!email) return fail("Email is required");
     try {
-        const { email } = await request.json();
-
-        if (!email) {
-            return NextResponse.json({ error: "Email is required" }, { status: 400 });
+        if (!(await allow(`forgot:${visitor(request)}`, 5, 3600)) || !(await allow("forgot:all", 10, 3600)))
+            return fail("Too many tries. Please wait an hour.", 429);
+        // A code goes only to the owner. Anyone else gets the same answer, so nothing leaks.
+        if (email === ownerEmail()) {
+            const code = randomInt(0, 1_000_000).toString().padStart(6, "0");
+            await getDb().insert(passwordResetOtps).values({
+                email,
+                otp: secretHash(`${email}:${code}`),
+                expiresAt: new Date(Date.now() + 10 * 60 * 1000),
+            });
+            await emailOwner(
+                "Your admin password code",
+                `<p>Your code is <strong>${code}</strong>. It works for 10 minutes.</p><p>If you did not ask for it, you can ignore this email.</p>`
+            );
         }
-
-        const otp = Math.floor(100000 + Math.random() * 900000).toString();
-        const expiresAt = new Date(Date.now() + 10 * 60 * 1000);
-
-        await db.insert(passwordResetOtps).values({ email, otp, expiresAt });
-
-        const brevoRes = await fetch("https://api.brevo.com/v3/smtp/email", {
-            method: "POST",
-            headers: {
-                "Content-Type": "application/json",
-                "api-key": process.env.BREVO_API_KEY!,
-            },
-            body: JSON.stringify({
-                sender: { name: "rifat-dev Admin", email: "rifatrashedulislam148@gmail.com" },
-                to: [{ email }],
-                subject: "Your Admin Password Reset Code",
-                htmlContent: `<p>Your OTP code is: <strong>${otp}</strong></p><p>This code expires in 10 minutes.</p>`,
-            }),
-        });
-
-        if (!brevoRes.ok) {
-            const errText = await brevoRes.text();
-            console.error("Brevo error:", errText);
-            return NextResponse.json({ error: "Failed to send email" }, { status: 500 });
-        }
-
         return NextResponse.json({ success: true });
     } catch (error) {
-        console.error("Forgot password error:", error);
-        return NextResponse.json({ error: "Something went wrong" }, { status: 500 });
+        console.error("Forgot password failed:", error);
+        return fail("Something went wrong", 500);
     }
 }
