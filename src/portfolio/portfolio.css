@@ -904,12 +904,120 @@ body header .w {
   min-height: 66px;
   max-width: 1380px;
 }
-@media (max-width: 1270px) {
+body header nav .nvi {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+body header nav .nvi[hidden] {
+  display: none;
+}
+body header nav .nvi svg {
+  width: 16px;
+  height: 16px;
+  color: #ff9ad8;
+}
+@media (max-width: 1160px) {
+  body header nav a {
+    padding: 10px 5px;
+    font-size: 14.5px;
+  }
+}
+@media (max-width: 1390px) {
   body header #nm2 {
     display: none;
   }
   body header nav {
     margin-right: auto;
+  }
+}
+body header .mb {
+  display: none;
+}
+@media (max-width: 1000px) {
+  body header .mb {
+    display: grid;
+    place-content: center;
+    gap: 5px;
+    width: 44px;
+    min-height: 44px;
+    padding: 0;
+    border-radius: 12px;
+  }
+  .mb i {
+    width: 20px;
+    height: 2px;
+    border-radius: 2px;
+    background: currentColor;
+    transition:
+      transform 0.25s,
+      opacity 0.25s;
+  }
+  .mb[aria-expanded="true"] i:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+  .mb[aria-expanded="true"] i:nth-child(2) {
+    opacity: 0;
+  }
+  .mb[aria-expanded="true"] i:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+  body header #nm2 {
+    display: block;
+    font-size: 17px;
+  }
+  .owner header #nm2 {
+    display: none;
+  }
+  body.owner header .mb {
+    margin-right: auto;
+  }
+  body header nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    margin: 0;
+    padding: 8px 16px 16px;
+    max-height: calc(100vh - 80px);
+    max-height: calc(100dvh - 80px);
+    overflow: hidden auto;
+    overscroll-behavior: contain;
+    background: #0f0c1c;
+    border-bottom: 1.5px solid #4b3aa8;
+    box-shadow: 0 30px 60px #000c;
+  }
+  body header nav.shown {
+    display: grid;
+    animation: mnu 0.25s ease-out;
+  }
+  body header nav a,
+  body header nav .nvi {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 46px;
+    padding: 0 10px;
+    font-size: 17px;
+    border-bottom: 1px solid #26214a;
+  }
+  body header nav a[hidden] {
+    display: none;
+  }
+  body header nav a:last-child {
+    border-bottom: 0;
+  }
+}
+@keyframes mnu {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body header nav.shown {
+    animation: none;
   }
 }
 .bot {
